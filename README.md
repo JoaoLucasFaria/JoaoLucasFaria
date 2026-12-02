@@ -1,10 +1,9 @@
 ## 👨‍💻 About me
 
-- 💻 Passionate about technology, automation and software development;
-- 🚀 Always learning new tools and building creative projects;
-- 🧠 Interested in Backend Development and AI;
-- 📚 Currently improving my skills in modern development technologies;
-- 🎯 Focused on becoming a better developer every day;
+- 🎓 Computer Science undergraduate at UFSJ, Brazil.
+- 💻 Interested in backend development, software engineering and system architecture.
+- 🤖 Experienced in academic AI research, with a focus on inclusive education.
+- 🚀 Building practical projects involving desktop applications, real-time video systems and game development.
 
 # 🤖 Main Programming Languages
 ![Python](https://img.shields.io/badge/Python-000?style=for-the-badge&logo=python)
